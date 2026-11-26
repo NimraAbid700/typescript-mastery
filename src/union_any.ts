@@ -1,0 +1,25 @@
+// In TypeScript, union types allow a value to be one of several specified types while keeping strict type safety, whereas the any type completely disables type checking.
+
+let subs: number | string = '1M' 
+
+let apiRequestStatus: 'pending' | 'success' | 'error' = 'pending'
+
+apiRequestStatus = 'success'
+// apiRequestStatus = 'done'   Not valid. Only choose from those which modes are given 
+
+let airlineSeat: 'aisle' | 'window' | 'middle' = 'aisle'
+
+airlineSeat = 'aisle'
+
+const orders = ['12', '20', '28', '42']
+
+let currentOrders: string | undefined;
+
+for(let order of orders) {
+    if(order === '28') {
+        currentOrders = order
+        break
+    }
+}
+
+console.log(currentOrders);
